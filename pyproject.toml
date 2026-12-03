@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oss-activity-report"
+version = "0.1.0"
+description = "Create a transparent snapshot of public GitHub repository activity."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "OSS Activity Report contributors" }]
+keywords = ["github", "open-source", "maintainers", "reporting"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+]
+
+dependencies = []
+
+[project.scripts]
+oss-activity-report = "oss_activity_report.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
